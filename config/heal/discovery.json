@@ -82,34 +82,35 @@
             "enabled": true,
             "collapsibleButtonText": "Data Repository"
           }
-        }
-      },
-      "exportFromDiscovery": {
-        "enabled": "true",
-        "buttons": [
-          {
-            "type": "addToDataLibrary",
-            "requiresLogin": "true"
-          },
-          {
-            "type": "manifest",
-            "label": "Manifest"
-          },
-          {
-            "type": "zip"
-          },
-          {
-            "type": "metadata"
+        },
+        "exportFromDiscovery": {
+          "enabled": true,
+          "buttons": [
+            {
+              "type": "zip",
+              "label": "Download Zip",
+              "requiresLogin": true
+            },
+            {
+              "type": "manifest",
+              "label": "Download Manifest",
+              "requiresLogin": true
+            },
+            {
+              "type": "exportToWorkspace",
+              "label": "Open In Workspace",
+              "requiresLogin": true
+            }
+          ],
+          "exportDataFields": {
+            "dataObjectField": "__manifest",
+            "datasetIdField": "_hdp_uid",
+            "dataObjectIdField": "object_id",
+            "dataObjectNameField": "file_name",
+            "dataObjectSizeField": "file_size",
+            "dataObjectMd5sumField": "md5",
+            "dataObjectUrlField": "commons_url"
           }
-        ],
-        "exportDataFields": {
-          "dataObjectField": "__manifest",
-          "datasetIdField": "_hdp_uid",
-          "dataObjectIdField": "object_id",
-          "dataObjectNameField": "file_name",
-          "dataObjectSizeField": "file_size",
-          "dataObjectMd5sumField": "md5",
-          "dataObjectUrlField": "commons_url"
         }
       },
       "exportToWorkspace": {
