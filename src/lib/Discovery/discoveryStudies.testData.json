@@ -1,0 +1,132 @@
+[
+  {
+    "_hdp_uid": "HDP00033",
+    "project_number": "1R61NS113258-01A1",
+    "study_metadata": {
+      "minimal_info": {
+        "study_name": "Multi-Omic Biomarkers for Neuropathic Pain Secondary to Chemotherapy",
+        "study_description": "Taxanes are among the most effective chemotherapeutic agents and are frequently used in the treatment of early stage and metastatic breast cancer. However, they are known to produce a pain condition known as Chemotherapy-Induced Peripheral Neuropathic Pain (CIPNP). CIPNP is one of the primary reasons a patient receives a limited dose of taxane. No diagnostic tool exists to identify patients that will develop CIPNP in"
+      }
+    },
+    "research_focus_area": "Preclinical and Translational Research in Pain Management",
+    "research_program": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+    "investigators_name": [
+      "JOSEPH F FOSS",
+      "Kenward B Johnson"
+    ],
+    "is_registered": false,
+    "tags": [
+      {
+        "name": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+        "category": "Research Program"
+      },
+      {
+        "name": "5141 Demographics",
+        "category": "Common Data Elements"
+      },
+      {
+        "name": "5051 PROMIS Item Bank v0.1 \u2013 Sleep Disturbance \u2013 Short Form 6a",
+        "category": "Common Data Elements"
+      }
+    ],
+    "authz": "",
+    "__accessible": 1
+  },
+  {
+    "_hdp_uid": "HDP00110",
+    "project_number": "1UG3NR019196-01",
+    "study_metadata": {
+      "minimal_info": {
+        "study_name": "Pain Response Evaluation of a Combined Intervention to Cope Effectively (PRECICE)",
+        "study_description": "Chronic musculoskeletal pain is common and often severe enough to be disabling. Some treatments such as cognitive behavioral therapies or analgesics may relieve pain for some, but not all patients.  Combining effective therapies and providing support to ensure that patients are motivated to adhere to their treatment may prove to be more beneficial to patients than prescribing a drug or recommending a single non-pharm"
+      }
+    },
+    "research_focus_area": "Clinical Research in Pain Management",
+    "research_program": "Pain Management Effectiveness Research Network",
+    "investigators_name": [
+      "Dennis Chua Ang"
+    ],
+    "is_registered": false,
+    "tags": [
+      {
+        "name": "Pain Management Effectiveness Research Network",
+        "category": "Research Program"
+      },
+      {
+        "name": "Vivli",
+        "category": "Data Repository"
+      },
+      {
+        "name": "5141 Demographics",
+        "category": "Common Data Elements"
+      }
+    ],
+    "authz": "",
+    "__accessible": 2
+  },
+  {
+    "_hdp_uid": "HDP00111",
+    "project_number": "1R61NS114954-01",
+    "study_metadata": {
+      "minimal_info": {
+        "study_name": "The Inflammatory Index as a Biomarker for Pain in Patients with Sickle Cell Disease",
+        "study_description": "Debilitating pain is the most common complication of sickle cell disease (SCD), but there is significant variability in pain expression in these patients. Currently, there is no plasma biomarker that can prognosticate which patients are likely to experience pain. The overall goal of this proposed research is to develop a biomarker that prognosticates the clinical expression of pain in SCD. Project aims are to (1) der"
+      }
+    },
+    "research_focus_area": "Preclinical and Translational Research in Pain Management",
+    "research_program": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+    "investigators_name": [
+      "Amanda M Brandow"
+    ],
+    "is_registered": false,
+    "tags": [
+      {
+        "name": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+        "category": "Research Program"
+      },
+      {
+        "name": "Vivli",
+        "category": "Data Repository"
+      },
+      {
+        "name": "5141 Demographics",
+        "category": "Common Data Elements"
+      }
+    ],
+    "authz": "/programs/open",
+    "__accessible": 1
+  },
+  {
+    "_hdp_uid": "HDP00330",
+    "project_number": "1R61NS113269-01",
+    "study_metadata": {
+      "minimal_info": {
+        "study_name": "Validation of a novel cortical biomarker signature for pain",
+        "study_description": "Chronic pain is a major health burden associated with immense economic and social costs. Predictive biomarkers that can identify individuals at risk of developing severe and persistent pain, which is associated with worse disability and greater reliance on opioids, would promote aggressive, early intervention that could halt the transition to chronic pain. The applicants team uncovered evidence of a unique cortical b"
+      }
+    },
+    "research_focus_area": "Preclinical and Translational Research in Pain Management",
+    "research_program": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+    "investigators_name": [
+      "Joyce Teixeira Da Silva",
+      "Siobhan  Schabrun"
+    ],
+    "is_registered": false,
+    "tags": [
+      {
+        "name": "Discovery and Validation of Biomarkers, Endpoints, and Signatures for Pain Conditions",
+        "category": "Research Program"
+      },
+      {
+        "name": "OpenNeuro",
+        "category": "Data Repository"
+      },
+      {
+        "name": "Open Science Framework",
+        "category": "Data Repository"
+      }
+    ],
+    "authz": "/programs/open",
+    "__accessible": 2
+  }
+]
