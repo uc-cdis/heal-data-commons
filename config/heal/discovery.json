@@ -302,7 +302,7 @@
                 "header": "Study Characteristics",
                 "fields": [
                   {
-                    "categories": false,
+                    "categories": "*",
                     "contentType": "tags",
                     "field": "tags"
                   }
