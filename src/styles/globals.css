@@ -6,9 +6,9 @@
 
 @import 'mantine-react-table-open/styles.css';
 
-@import "tailwindcss/base";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
 
 @layer base {
   html {
@@ -70,4 +70,12 @@
 /* Set global default font to Monserrat */
 body {
   font-family: 'Montserrat', sans-serif;
+}
+
+/*
+ * Selected table rows: Override to avoid dark backgrounds on table rows.
+ */
+:root[data-mantine-color-scheme='light'] {
+  --mrt-selected-row-background-color: var(--mantine-color-accent-0);
+  --mrt-selected-row-hover-background-color: var(--mantine-color-accent-1);
 }

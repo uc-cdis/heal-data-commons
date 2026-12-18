@@ -68,14 +68,11 @@
               "doi_resolvable_link"
             ],
             "searchableAndSelectableTextFields": {
-              "Study Name": "study_metadata.minimal_info.study_name",
-              "Project Number": "project_number",
-              "DOI": "doi_identifier",
-              "Research Program": "research_program",
-              "CDE Drupal ID": "cde.standardMappings.instrument.id",
-              "CDE Field Name": "cde.fields.name",
-              "CDE Field Source": "cde.fields.standardMappings.source",
-              "Study Description Summary": "study_metadata.minimal_info.study_description"
+              "HEAL CDE Name": "variable_metadata.standards_mappings_instrument_titles",
+              "Variable Source and/or ID": "variable_metadata.field_standards_mappings_id_source_combos",
+              "Variable Title": "variable_metadata.field_titles",
+              "Variable Name": "variable_metadata.field_names",
+              "Variable Description": "variable_metadata.field_descriptions"
             }
           },
           "tagSearchDropdown": {
